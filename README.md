@@ -176,4 +176,8 @@ one folder per topic in study-plan order. Each problem has its exact accepted co
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/captlameik/leetcode-submissions/tree/master/1071-greatest-common-divisor-of-strings) |
+## Array
+|  |
+| ------- |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/captlameik/leetcode-submissions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 <!---LeetCode Topics End-->
