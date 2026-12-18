@@ -152,3 +152,15 @@ one folder per topic in study-plan order. Each problem has its exact accepted co
 
 - [ ] 739. Daily Temperatures — Medium — `739-daily-temperatures`
 - [ ] 901. Online Stock Span — Medium — `901-online-stock-span`
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Two Pointers
+|  |
+| ------- |
+| [1768-merge-strings-alternately](https://github.com/captlameik/leetcode-submissions/tree/master/1768-merge-strings-alternately) |
+## String
+|  |
+| ------- |
+| [1768-merge-strings-alternately](https://github.com/captlameik/leetcode-submissions/tree/master/1768-merge-strings-alternately) |
+<!---LeetCode Topics End-->
