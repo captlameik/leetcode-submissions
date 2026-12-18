@@ -179,5 +179,10 @@ one folder per topic in study-plan order. Each problem has its exact accepted co
 ## Array
 |  |
 | ------- |
+| [0605-can-place-flowers](https://github.com/captlameik/leetcode-submissions/tree/master/0605-can-place-flowers) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/captlameik/leetcode-submissions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+## Greedy
+|  |
+| ------- |
+| [0605-can-place-flowers](https://github.com/captlameik/leetcode-submissions/tree/master/0605-can-place-flowers) |
 <!---LeetCode Topics End-->
